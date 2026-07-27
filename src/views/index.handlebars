@@ -1,0 +1,28 @@
+{{#each products}}
+
+<div>
+
+<h3>{{this.title}}</h3>
+
+<p>
+Precio: ${{this.price}}
+</p>
+
+<p>
+Categoría: {{this.category}}
+</p>
+
+
+<button onclick="agregarCarrito('{{this._id}}')">
+    Agregar al carrito
+</button>
+
+
+</div>
+
+<hr>
+
+{{/each}}
+
+
+<script src="/js/products.js"></script>
